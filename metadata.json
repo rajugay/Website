@@ -1,0 +1,6 @@
+{
+  "name": "HARMAN CAFA",
+  "description": "India's Free Sarkari Naukri, Results, Admit Cards & Career Opportunities Platform in English and Punjabi",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
